@@ -26,6 +26,10 @@ More at [teemusk.com/blog](https://teemusk.com/blog/).
 
 Client work isn't open source, so what's public here is older Swift experiments and things I built for my own amusement. The current work lives on [teemusk.com](https://teemusk.com).
 
+### Massruum
+
+I also run [Massruum](https://massruum.ee), a WordPress and WooCommerce studio in Tallinn. Custom block themes instead of page builders, which is why the sites load in under a second. New builds and webshops, plus taking over existing sites that need rescuing.
+
 ### Elsewhere
 
 [teemusk.com](https://teemusk.com) · [LinkedIn](https://www.linkedin.com/in/tanelteemusk/) · [X](https://x.com/tanelteemusk) · [Hire me](https://teemusk.com/contact/)
